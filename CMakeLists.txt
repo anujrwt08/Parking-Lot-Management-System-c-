@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.5)
+project(simple_cpp_backend)
+set(CMAKE_CXX_STANDARD 11)
+add_executable(server server.cpp)
+if (WIN32)
+    target_link_libraries(server PRIVATE ws2_32)
+endif()

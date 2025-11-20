@@ -1,0 +1,16 @@
+cd 'd:\oops harhs'
+Start-Process -FilePath '.\server.exe' -ArgumentList '8080'
+
+stop:
+taskkill /IM server.exe /F
+
+
+
+Build (only if you need to recompile)
+cd 'd:\oops harhs'
+g++ server.cpp -o server.exe -lws2_32
+
+
+
+cd 'd:\oops harhs'
+.\server.exe 8080

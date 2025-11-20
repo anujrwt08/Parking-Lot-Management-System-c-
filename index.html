@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parking Lot Manager</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <header>
+        <h1>🅿️ Parking Lot Management System</h1>
+    </header>
+
+    <main class="container">
+        <section class="form-panel">
+            <h2>Park Vehicle</h2>
+            <form id="parking-form">
+                <div class="form-group">
+                    <label for="plate">License Plate:</label>
+                    <input type="text" id="plate" required>
+                </div>
+                <div class="form-group">
+                    <label for="type">Vehicle Type:</label>
+                    <select id="type" required>
+                        <option value="Car">Car</option>
+                        <option value="Motorcycle">Motorcycle</option>
+                    </select>
+                </div>
+                <button type="submit" id="park-btn">Check In</button>
+            </form>
+        </section>
+
+        <section class="list-panel">
+            <h2>Parked Vehicles</h2>
+            <table id="parked-table">
+                <thead>
+                    <tr>
+                        <th>Plate</th>
+                        <th>Type</th>
+                        <th>Entry Time</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="parking-list">
+                    </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="script.js"></script> 
+</body>
+</html>
