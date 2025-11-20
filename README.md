@@ -103,11 +103,3 @@ tasklist /FI "IMAGENAME eq server.exe"
 
 - Use at your own risk. The code is provided for learning and local development purposes only.
 
----
-
-If you want, I can also:
-- Add request logging to `server.cpp`.
-- Re-enable threaded handling and update `CMakeLists.txt` with thread-related flags.
-- Add small PowerShell test script that runs the health checks automatically.
-
-Tell me which of those you'd like next.
